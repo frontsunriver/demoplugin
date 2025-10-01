@@ -1,0 +1,17 @@
+{
+  "name": "demoplugin",
+  "version": "0.0.1",
+  "description": "This is customized cordova plugin for upa integration",
+  "cordova": {
+    "id": "demoplugin",
+    "platforms": [
+      "android"
+    ]
+  },
+  "keywords": [
+    "ecosystem:cordova",
+    "cordova-android"
+  ],
+  "author": "sunriver",
+  "license": "ISC"
+}
