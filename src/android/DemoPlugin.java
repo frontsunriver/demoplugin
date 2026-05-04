@@ -158,6 +158,7 @@ public class DemoPlugin extends CordovaPlugin {
                 callbackContext.error("Failed connecting");
             } else {
                 this._isConnected = true;
+                this._device.sendReady();
                 callbackContext.success("Connected successfully");
             }
         } catch(Exception e) {
